@@ -10,7 +10,7 @@ Connect elevaite365 to Azure DevOps Test Plans so scenario results are pushed au
 | Where | What you need |
 | --- | --- |
 | **Azure DevOps** | An account with **Basic + Test Plans** access level, or a Visual Studio Enterprise subscription |
-| **elevaite365** | A **Team Admin** account, to configure the DevOps Binding on a scenario |
+| **elevaite365** | An **Owner** or **Admin** account, to configure the DevOps Binding on a scenario |
 
 !!! warning "Basic access is not enough"
     Without the Basic + Test Plans access level, every Test Plans write operation is rejected with a `403` error. See [403 errors](#403-error-when-pushing-results) below.

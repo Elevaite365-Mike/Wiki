@@ -34,6 +34,14 @@ New here? The quickstart takes you from an empty instance to a scheduled test.
 
     [:octicons-arrow-right-24: Building tests](tests/create-test-script.md)
 
+-   :material-sitemap:{ .lg .middle } **Flows**
+
+    ---
+
+    Connect scenarios and tests into one visual process, with decisions, shared data, parallel work, schedules and a single result.
+
+    [:octicons-arrow-right-24: Build a flow](flows/index.md)
+
 -   :material-code-braces:{ .lg .middle } **Commands**
 
     ---
@@ -62,7 +70,7 @@ New here? The quickstart takes you from an empty instance to a scheduled test.
 
 ## Tips & tricks
 
-Seven habits that keep a suite trustworthy.
+Eight habits that keep a suite trustworthy.
 
 <div class="grid cards" markdown>
 
@@ -122,6 +130,14 @@ Seven habits that keep a suite trustworthy.
 
     [:octicons-arrow-right-24: Create scenarios](quickstart/create-scenarios.md)
 
+-   **Use a flow when the process branches**
+
+    ---
+
+    A scenario is one ordered list. Once later work depends on a result, needs shared data, or could run side by side, build a flow.
+
+    [:octicons-arrow-right-24: Understand flows](flows/index.md)
+
 </div>
 
 ## Popular pages
@@ -134,6 +150,7 @@ Seven habits that keep a suite trustworthy.
 - [Loop](commands/loop.md): fields, ranges and data-driven runs
 - [Conditionals](tests/conditionals.md): branch a test instead of failing it
 - [Create scenarios](quickstart/create-scenarios.md): group and schedule tests
+- [Create your first flow](flows/create-your-first-flow.md): connect tests into a business process
 - [Video library](help/videos.md): every demo, mapped to its article
 - [External API](api/index.md): trigger runs from CI/CD
 - [Endpoint reference](api/endpoints.md): every API path, by region

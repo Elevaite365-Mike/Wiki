@@ -2,6 +2,8 @@
 
 A conditional turns a verify step into a fork in the test. Instead of failing when the check does not hold, the step runs one set of steps if the check passed and another if it did not, then carries on with the rest of the test.
 
+This page covers branching inside one test. To branch between scenarios and tests, see [Conditions in a flow](../flows/logic-variables-replacements.md#conditions).
+
 Use it for the parts of a process that do not happen every time: a warning dialog that only some records raise, an approval button that only appears for large amounts, a search that sometimes returns nothing.
 
 ## Add one

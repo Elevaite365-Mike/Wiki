@@ -51,6 +51,8 @@ Welcome to elevaite365, the no-code companion for testing Microsoft Dynamics 365
 
 By the end you'll have a fully automated test guarding one of your critical processes. No code required.
 
+Once that works, you can [create your first flow](../flows/create-your-first-flow.md) to connect several scenarios and tests, make decisions, and pass data between them.
+
 Let's get started.
 
 [Setup your team :octicons-arrow-right-24:](setup-your-team.md){ .md-button .md-button--primary }

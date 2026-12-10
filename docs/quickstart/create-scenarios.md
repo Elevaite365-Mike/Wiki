@@ -9,6 +9,9 @@ Key points:
 - Scenarios can be scheduled
 - Scenarios can be connected to Azure DevOps for [execution](../integrations/azure-devops.md) and [results](../integrations/azure-devops-test-plans.md)
 
+!!! tip "Need decisions or parallel work?"
+    Use a [flow](../flows/index.md) when the process branches on a result, passes data between steps, or runs independent work side by side. A flow can use this whole scenario as one step.
+
 ## Create a scenario
 
 Navigate to the **Scenarios** page by clicking the Scenarios tab at the top of your browser.
@@ -62,7 +65,9 @@ The toolbar lets you:
 
 <!-- TODO screenshot: One-off and recurring schedule options (was create-scenarios-recurring.png; the source file is private on the old wiki) -->
 
-When you schedule a scenario you can set it as **one-off** or **recurring**. Both options let you choose a time and timezone.
+A schedule can run **Once**, **Hourly**, **Daily**, **Weekly** or **Monthly**. Every schedule has a start date, a time and a timezone, and a weekly one also lets you pick the weekdays. The summary shows the next run before you save.
+
+You can also create a schedule from the **Scheduled** page in the Scenarios area. It lists every schedule for your scenarios and flows, and lets you edit, pause, resume or delete them. Scheduling works the same way for flows, see [Schedule a flow](../flows/run-schedule-results.md#schedule-a-flow) for each field in detail.
 
 !!! tip "Trigger scenarios from your own systems"
     Scenarios can also be run through the [External API](../api/index.md), which is how CI/CD pipelines and partner integrations kick off a run and collect results.
@@ -72,4 +77,4 @@ When you schedule a scenario you can set it as **one-off** or **recurring**. Bot
 
 ---
 
-Next: [Create a test script](../tests/create-test-script.md)
+Next: [Create a test script](../tests/create-test-script.md) · [Understand flows](../flows/index.md)

@@ -24,7 +24,7 @@ Sign in at the URL for your allocated region. Your instance lives in exactly one
 
 This section assumes your instance has been set up and you're an admin.
 
-1. Sign in with an account that has **Admin** permissions.
+1. Sign in as an **Owner** or **Admin**.
 2. Select your **organisation name** in the upper right corner.
 3. Select **Manage Users**.
 4. Enter the team member's **email address** and click **Invite**.
@@ -57,12 +57,15 @@ Complete the sign-up form with your first name, last name, email address and a p
 
 ## Roles
 
-elevaite365 currently supports two roles:
+elevaite365 has three roles:
 
-| Role | Purpose |
+| Role | What it can do |
 | --- | --- |
-| **Admin** | Full access, including managing users and organisation settings |
-| **User** | Build, run and review tests |
+| **Owner** | Everything an Admin can do, and delete the organisation |
+| **Admin** | Everything a Member can do, plus manage users, API tokens and organisation settings such as the AI opt-in |
+| **Member** | Build, run and review tests, scenarios and flows |
+
+Owner and Admin are the same apart from deleting the organisation.
 
 ---
 

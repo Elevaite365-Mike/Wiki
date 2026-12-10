@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Series and Parallel compared</title>
+  <desc id="desc">The Series example starts three steps in numbered order. The Parallel example starts three independent steps together.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#8B838E"/></marker><filter id="shadow"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-opacity=".1"/></filter></defs>
+  <rect width="1200" height="520" rx="22" fill="#F7F4F8"/>
+  <text x="54" y="58" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#6B1B72" letter-spacing="1.4">ORDER OR SPEED?</text>
+  <text x="54" y="90" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#27222B">Choose the mode that matches the dependency.</text>
+
+  <rect x="54" y="126" width="520" height="340" rx="18" fill="#FFFFFF" stroke="#D9D2DC"/>
+  <circle cx="88" cy="162" r="16" fill="#6B1B72"/><text x="88" y="168" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="118" y="168" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#27222B">Series</text>
+  <text x="88" y="197" font-family="Arial, sans-serif" font-size="14" fill="#6C6570">Use when each step depends on the one before it.</text>
+  <line x1="138" y1="304" x2="494" y2="304" stroke="#8B838E" stroke-width="3" marker-end="url(#arrow)"/>
+  <g filter="url(#shadow)"><rect x="82" y="246" width="132" height="116" rx="13" fill="#FFF9F7" stroke="#F2C2B7"/><circle cx="98" cy="262" r="12" fill="#FF613C"/><text x="98" y="267" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">1</text><text x="148" y="292" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#27222B">Create</text><text x="148" y="316" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#6C6570">customer</text></g>
+  <g filter="url(#shadow)"><rect x="248" y="246" width="132" height="116" rx="13" fill="#FFF9F7" stroke="#F2C2B7"/><circle cx="264" cy="262" r="12" fill="#FF613C"/><text x="264" y="267" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">2</text><text x="314" y="292" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#27222B">Create</text><text x="314" y="316" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#6C6570">order</text></g>
+  <g filter="url(#shadow)"><rect x="414" y="246" width="132" height="116" rx="13" fill="#FFF9F7" stroke="#F2C2B7"/><circle cx="430" cy="262" r="12" fill="#FF613C"/><text x="430" y="267" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">3</text><text x="480" y="292" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#27222B">Post</text><text x="480" y="316" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#6C6570">invoice</text></g>
+  <rect x="82" y="392" width="222" height="34" rx="17" fill="#F0E9F3"/><text x="193" y="414" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#6B1B72">ORDER IS GUARANTEED</text>
+
+  <rect x="626" y="126" width="520" height="340" rx="18" fill="#FFFFFF" stroke="#D9D2DC"/>
+  <path d="M650 151 L666 162 L650 173 M666 162 H682" fill="none" stroke="#178A67" stroke-width="3" stroke-linecap="round"/><text x="704" y="168" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#27222B">Parallel</text>
+  <text x="660" y="197" font-family="Arial, sans-serif" font-size="14" fill="#6C6570">Use when the steps are independent and may start together.</text>
+  <circle cx="886" cy="238" r="20" fill="#178A67"/><path d="M878 228 L895 238 L878 248 Z" fill="#FFFFFF"/>
+  <path d="M886 258 C886 282 736 272 736 300" fill="none" stroke="#178A67" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M886 258 L886 300" fill="none" stroke="#178A67" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M886 258 C886 282 1036 272 1036 300" fill="none" stroke="#178A67" stroke-width="3" marker-end="url(#arrow)"/>
+  <g filter="url(#shadow)"><rect x="670" y="306" width="132" height="88" rx="13" fill="#F6FFFB" stroke="#B8DFD1"/><text x="736" y="344" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#27222B">Chrome</text><text x="736" y="368" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#6C6570">dashboard</text></g>
+  <g filter="url(#shadow)"><rect x="820" y="306" width="132" height="88" rx="13" fill="#F6FFFB" stroke="#B8DFD1"/><text x="886" y="344" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#27222B">Edge</text><text x="886" y="368" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#6C6570">dashboard</text></g>
+  <g filter="url(#shadow)"><rect x="970" y="306" width="132" height="88" rx="13" fill="#F6FFFB" stroke="#B8DFD1"/><text x="1036" y="344" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#27222B">API</text><text x="1036" y="368" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#6C6570">health check</text></g>
+  <rect x="670" y="410" width="235" height="34" rx="17" fill="#DDF3EA"/><text x="787" y="432" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#12674E">FINISH ORDER MAY VARY</text>
+</svg>

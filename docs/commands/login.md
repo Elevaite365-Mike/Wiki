@@ -9,6 +9,8 @@
 - **URL**: optional. Point it at an environment restricted by Microsoft authentication. Once the login form loads on this URL, the automation takes over. Leave it empty to sign in on the current page, see [Logging in from the current page](#logging-in-from-the-current-page)
 - **User Account**: a dropdown showing the users added on the [Authentication tab](../quickstart/setup-test-users.md) of the Library page
 
+In a flow, a **Search & replace** step can swap the user for one run without changing the test. See [Change the Microsoft login user](../flows/logic-variables-replacements.md#change-the-microsoft-login-user).
+
 ## Microsoft Login With MFA
 
 **Purpose**: a handy command for making the test log in to a Microsoft account with MFA.

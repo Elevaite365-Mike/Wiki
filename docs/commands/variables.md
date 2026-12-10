@@ -1,5 +1,7 @@
 # Variables
 
+Flows can set and read these same variables between scenario and test steps. See [Variables in a flow](../flows/logic-variables-replacements.md#variables-in-a-flow).
+
 ## Set Variable
 
 **Purpose**: take a value from a field on the page and save it to a variable.

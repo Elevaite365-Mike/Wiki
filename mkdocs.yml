@@ -105,6 +105,14 @@ nav:
       - Using the test recorder: tests/test-recorder.md
       - Conditionals: tests/conditionals.md
       - Templates: tests/templates.md
+  - Flows:
+      - Understand flows: flows/index.md
+      - Create your first flow: flows/create-your-first-flow.md
+      - Build and edit a flow: flows/build-and-edit.md
+      - Conditions, variables and replacements: flows/logic-variables-replacements.md
+      - Run, schedule and review results: flows/run-schedule-results.md
+      - Collaborate and manage flows: flows/collaborate-and-manage.md
+      - Troubleshoot flows: flows/troubleshoot-flows.md
   - Commands:
       - Overview: commands/index.md
       - Mouse & keyboard: commands/mouse-keyboard.md

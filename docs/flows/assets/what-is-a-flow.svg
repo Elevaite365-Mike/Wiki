@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">What a Flow does</title>
+  <desc id="desc">A Flow begins at Start, runs an existing Scenario, checks whether it passed, then continues along a matching branch to a Test or a diagnostic step.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8B838E"/></marker>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#392C3C" flood-opacity=".12"/></filter>
+  </defs>
+  <rect width="1200" height="520" rx="22" fill="#F7F4F8"/>
+  <text x="56" y="56" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#6B1B72" letter-spacing="1.6">A BUSINESS PROCESS, MADE VISIBLE</text>
+  <text x="56" y="91" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#27222B">Reuse work. Make a decision. Continue on the right path.</text>
+
+  <line x1="170" y1="246" x2="298" y2="246" stroke="#8B838E" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="510" y1="246" x2="622" y2="246" stroke="#8B838E" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M 822 246 C 880 246, 868 166, 926 166" fill="none" stroke="#178A67" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M 822 246 C 880 246, 868 346, 926 346" fill="none" stroke="#B6533E" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="56" y="190" width="114" height="112" rx="16" fill="#FFFFFF" stroke="#E0D9E2"/>
+    <circle cx="113" cy="228" r="16" fill="#FFE4DE"/>
+    <path d="M108 219 L122 228 L108 237 Z" fill="#FF613C"/>
+    <text x="113" y="274" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#27222B">Start</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="302" y="174" width="208" height="144" rx="16" fill="#FFFFFF" stroke="#DCD4DF"/>
+    <rect x="302" y="174" width="208" height="36" rx="16" fill="#F0E9F3"/>
+    <rect x="302" y="194" width="208" height="16" fill="#F0E9F3"/>
+    <circle cx="326" cy="192" r="8" fill="#6B1B72"/>
+    <text x="342" y="198" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#6B1B72">SCENARIO</text>
+    <text x="324" y="246" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#27222B">Create sales order</text>
+    <text x="324" y="276" font-family="Arial, sans-serif" font-size="14" fill="#6C6570">4 existing Tests</text>
+    <rect x="324" y="288" width="118" height="22" rx="11" fill="#FFF0EC"/>
+    <text x="383" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#A63F28">CONTINUE ON FAILURE</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="626" y="188" width="196" height="116" rx="58" fill="#6B1B72"/>
+    <path d="M666 227 H688 M688 227 L700 215 M688 227 L700 239" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="720" y="234" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">Passed?</text>
+    <text x="724" y="264" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#EADDEC">Choose one path</text>
+  </g>
+
+  <rect x="844" y="132" width="72" height="24" rx="12" fill="#DDF3EA"/>
+  <text x="880" y="149" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#12674E">PASSED</text>
+  <rect x="844" y="356" width="72" height="24" rx="12" fill="#F8E2DE"/>
+  <text x="880" y="373" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#963B2B">FAILED</text>
+
+  <g filter="url(#shadow)">
+    <rect x="930" y="110" width="220" height="112" rx="16" fill="#FFFFFF" stroke="#C9E5DB"/>
+    <rect x="930" y="110" width="7" height="112" rx="3.5" fill="#178A67"/>
+    <text x="958" y="143" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#178A67">TEST</text>
+    <text x="958" y="174" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#27222B">Post invoice</text>
+    <text x="958" y="199" font-family="Arial, sans-serif" font-size="14" fill="#6C6570">Continue the process</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="930" y="292" width="220" height="112" rx="16" fill="#FFFFFF" stroke="#E9CFC9"/>
+    <rect x="930" y="292" width="7" height="112" rx="3.5" fill="#B6533E"/>
+    <text x="958" y="325" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#B6533E">TEST</text>
+    <text x="958" y="356" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#27222B">Capture evidence</text>
+    <text x="958" y="381" font-family="Arial, sans-serif" font-size="14" fill="#6C6570">Investigate the failure</text>
+  </g>
+
+  <text x="56" y="476" font-family="Arial, sans-serif" font-size="15" fill="#6C6570">Each card records its own outcome in one visual result.</text>
+</svg>
