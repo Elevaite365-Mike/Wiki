@@ -4,7 +4,7 @@ A **flow** connects your existing scenarios and tests into one business process.
 
 You build a flow by adding cards to a canvas. The lines between them show what runs next.
 
-![A flow connects existing tests, makes a decision, and continues along the matching path.](assets/what-is-a-flow.svg)
+![A flow in the editor, with three tests running in parallel below Start and a fourth after one of them.](../assets/img/flows-editor.png)
 
 Reach for a flow when a process is more than a single list of tests. An order-to-cash flow could:
 

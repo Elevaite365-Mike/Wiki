@@ -14,7 +14,7 @@ elevaite365 checks the flow first. This is the **Run readiness** check, and it l
 - a variable taken from the wrong application or environment
 - parallel paths that write to the same variable
 
-![Every run passes a readiness check before it is queued, runs, and is recorded in Results.](assets/run-lifecycle.svg)
+<!-- TODO screenshot: the Run readiness panel showing one problem and one warning -->
 
 ### Problems and warnings
 

@@ -100,11 +100,11 @@ If the step already has steps below it when you add a condition, the menu asks w
 
 When a card has two or more steps directly below it, the connecting line shows which mode they use, **Series** or **Parallel**.
 
-![Series starts sibling steps in order, while Parallel starts independent siblings together.](assets/series-parallel.svg)
-
 ### Series
 
 Choose **Series** when order matters. Number badges show which step starts first.
+
+<!-- TODO screenshot: sibling steps in Series, showing the Series label and the number badges -->
 
 Typical uses:
 

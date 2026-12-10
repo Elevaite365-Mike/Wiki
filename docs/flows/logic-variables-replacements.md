@@ -15,8 +15,6 @@ A condition checks the step directly above it and sends the flow down one of two
 !!! info "Not the same as a test conditional"
     This page is about branching between scenarios and tests in a flow. To branch inside a single test, see [Conditionals](../tests/conditionals.md).
 
-![Conditions on a scenario or test branch on Passed or Failed. Conditions on a variable branch on True or False.](assets/condition-types.svg)
-
 ### Condition on a result
 
 Add a condition directly after a **Scenario** or **Test**. It gives two paths:
@@ -174,8 +172,6 @@ Secret and file variables cannot be inserted into text. To check whether one is 
 ## Search & replace
 
 **Search & replace** changes inputs just before a scenario or test runs. Use it when the same library test needs different data on different paths, in different environments, or for different business cases.
-
-![Search & replace can affect only the next step, or every scenario and test below it.](assets/search-replace-scope.svg)
 
 ### Replace text or insert a variable
 

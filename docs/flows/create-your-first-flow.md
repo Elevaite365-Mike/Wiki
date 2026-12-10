@@ -39,8 +39,6 @@ Select **From a scenario**, choose the scenario that creates the purchase order,
 
 Read the canvas from **Start** downwards.
 
-![The flow editor has a toolbar, canvas, step cards, add controls and a settings panel.](assets/editor-map.svg)
-
 | Area | What you do there |
 |---|---|
 | **Toolbar** | See save status, refresh, open more actions, view **Run History**, run the flow, or create another flow. |
@@ -73,7 +71,7 @@ A **Passed or failed?** row appears at the bottom of the scenario card, with **P
 
 A condition directly below a scenario or test checks that step's result on its own. There is nothing to configure.
 
-![A condition sends a passed run left and a failed run right.](assets/condition-paths.svg)
+![A scenario card with a Passed or failed? row, and a + under each of the Passed and Failed paths.](../assets/img/flows-condition-result.png)
 
 ## 6. Add the approval test
 
