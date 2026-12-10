@@ -1,6 +1,6 @@
 # Variables
 
-Flows can set and read these same variables between scenario and test steps. See [Variables in a flow](../flows/logic-variables-replacements.md#variables-in-a-flow).
+In a flow you can also change one of these variables partway through a run, or branch on its value. See [Variables in a flow](../flows/logic-variables-replacements.md#variables-in-a-flow).
 
 ## Set Variable
 

@@ -1,6 +1,6 @@
 # Understand flows
 
-A **flow** connects your existing scenarios and tests into one business process. It can make a decision from a result, pass data from one step to the next, and run independent work at the same time.
+A **flow** connects your existing scenarios and tests into one business process. It can make a decision from a result, change a variable such as the legal entity partway through, and run independent work at the same time.
 
 You build a flow by adding cards to a canvas. The lines between them show what runs next.
 
@@ -11,7 +11,7 @@ Reach for a flow when a process is more than a single list of tests. An order-to
 1. Create a sales order in Dynamics 365.
 2. Run invoicing and a warehouse check at the same time.
 3. Take a **Passed** or **Failed** path depending on the result.
-4. Hand a value created in one step to a later step.
+4. Switch the legal entity and run the same tests again.
 5. Record one result for the whole process.
 
 ## Before you begin
@@ -20,7 +20,7 @@ A flow reuses what is already in your library. You will normally need:
 
 - at least one [test](../tests/create-test-script.md), and often a [scenario](../quickstart/create-scenarios.md)
 - the applications and environments those tests use
-- any [variables](../commands/variables.md) that carry data between steps
+- any [variables](../commands/variables.md) those tests use
 
 Every role (Owner, Admin and Member) can create, edit, run and delete flows. See [Roles](../quickstart/setup-your-team.md#roles).
 
@@ -31,7 +31,7 @@ Both run more than one test. They suit different jobs.
 | Use a scenario when | Use a flow when |
 |---|---|
 | Tests run as one list, top to bottom. | The process branches, or some work can run in parallel. |
-| You want a quick end-to-end run. | You need to pass or change values between steps. |
+| You want a quick end-to-end run. | You need to change a variable, such as the legal entity, partway through. |
 | Every run uses the tests exactly as they are. | You need different data or a different Microsoft login user on one path. |
 | One pass or fail for the list is enough. | You want to see the outcome of every decision and branch. |
 
@@ -71,9 +71,9 @@ Add a **Condition** directly after a scenario, test or **Get variable** step.
 
 Only the matching path runs. The other is shown as skipped in the result.
 
-### Pass data between steps
+### Change variables partway through
 
-**Set variable** gives a variable a value. **Get variable** reads its current value. These are the same variables your tests use. Text fields also accept variable references such as `{{Customer number}}`.
+Your tests already share variables, so a value one test saves is there for the next. A flow adds **Set variable**, which changes a value mid-run so you can run the same test with another legal entity or test user, and **Get variable**, which reads a value for a condition.
 
 ### Change inputs without changing the library
 

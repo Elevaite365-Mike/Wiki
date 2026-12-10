@@ -10,7 +10,7 @@ Key points:
 - Scenarios can be connected to Azure DevOps for [execution](../integrations/azure-devops.md) and [results](../integrations/azure-devops-test-plans.md)
 
 !!! tip "Need decisions or parallel work?"
-    Use a [flow](../flows/index.md) when the process branches on a result, passes data between steps, or runs independent work side by side. A flow can use this whole scenario as one step.
+    Use a [flow](../flows/index.md) when the process branches on a result, changes a variable partway through, or runs independent work side by side. A flow can use this whole scenario as one step.
 
 ## Create a scenario
 

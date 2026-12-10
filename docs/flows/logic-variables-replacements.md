@@ -1,9 +1,9 @@
 # Conditions, variables and replacements
 
-Three kinds of step let a flow make decisions and move data around:
+Three kinds of step let a flow make decisions and change its configuration as it runs:
 
 - **Condition** picks which path runs.
-- **Set variable** and **Get variable** carry values through the run.
+- **Set variable** changes a variable partway through a run. **Get variable** reads one so a condition can branch on it.
 - **Search & replace** changes a scenario's or test's inputs for this run.
 
 Start from the business rule you want to express, then use the simplest step that does it.
@@ -79,7 +79,12 @@ Select **Remove conditional** from the condition's menu. elevaite365 warns you t
 
 ## Variables in a flow
 
-Flows use the same variables as your tests. A variable holds a value such as a customer number, an invoice ID, a file or a protected credential. See [Variables](../commands/variables.md) for how tests set and change them.
+Variables are already shared between your tests. If a *Create customer* test saves the customer number to a variable, and a *Create sales order* test uses the same variable, the two are linked wherever they run. A flow does not change that, and you do not need a flow step to hand a value from one test to the next. See [Variables](../commands/variables.md) for how tests set and use them.
+
+Flows add two steps on top:
+
+- **Set variable** changes a variable's value partway through a run, so the tests after it run with a different configuration.
+- **Get variable** reads a variable so a condition can choose a path from its value.
 
 ### Where variables live
 
@@ -100,7 +105,7 @@ Two runs of the same flow therefore cannot change each other's starting data.
 
 ## Set variable
 
-Use **Set variable** to supply or change a value before a later step needs it.
+Use **Set variable** to switch configuration in the middle of a flow, so you can run the same test more than once with different settings. Legal entity and test user are the most common: set the variable, run the test, set it again, run the test again. See [Run one test for two legal entities](#run-one-test-for-two-legal-entities).
 
 1. Add **Set variable**.
 2. Select **Choose a variable**.
@@ -138,11 +143,11 @@ The secret is masked everywhere in the flow: the editor, logs, results, exports,
 
 ## Get variable
 
-Use **Get variable** to read a variable's value at that point in the run.
+**Get variable** is for conditions. It reads a variable's value at that point in the run, and the condition on it picks the **True** or **False** path. See [Condition on a variable](#condition-on-a-variable).
 
 1. Add **Get variable**.
 2. Select the variable.
-3. To choose a path from the value, add a condition directly below it.
+3. Add a condition to it, then choose the comparison.
 
 Once **Get variable** has a condition below it, you cannot switch it to **Set** until you remove the condition.
 
@@ -210,13 +215,16 @@ If there is no scenario or test in scope below the step, **Run readiness** block
 
 ## Common patterns
 
-### Carry an ID from setup into later work
+### Run one test for two legal entities
 
 ```text
-Set variable: Customer account = 10001
-  └─ Search & replace: DEFAULT-CUSTOMER → {{Customer account}}
-       └─ Create order (scenario)
+Set variable: Legal entity = USMF
+  └─ Create sales order (test)
+       └─ Set variable: Legal entity = DEMF
+            └─ Create sales order (test)
 ```
+
+The test reads the **Legal entity** variable as it always does. The flow just changes the value between the two runs.
 
 ### Branch on an amount
 

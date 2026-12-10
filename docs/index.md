@@ -38,7 +38,7 @@ New here? The quickstart takes you from an empty instance to a scheduled test.
 
     ---
 
-    Connect scenarios and tests into one visual process, with decisions, shared data, parallel work, schedules and a single result.
+    Connect scenarios and tests into one visual process, with decisions, parallel work, schedules and a single result.
 
     [:octicons-arrow-right-24: Build a flow](flows/index.md)
 
@@ -134,7 +134,7 @@ Eight habits that keep a suite trustworthy.
 
     ---
 
-    A scenario is one ordered list. Once later work depends on a result, needs shared data, or could run side by side, build a flow.
+    A scenario is one ordered list. Once later work depends on a result, needs a different configuration partway through, or could run side by side, build a flow.
 
     [:octicons-arrow-right-24: Understand flows](flows/index.md)
 

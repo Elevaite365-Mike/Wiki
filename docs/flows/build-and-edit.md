@@ -10,8 +10,8 @@ Select the **+** below **Start**, below another step, or on a condition path. Th
 |---|---|---|
 | **Run** | **Scenario** | Runs a copy of an existing scenario and its tests. |
 | **Run** | **Test** | Runs one test from a chosen application and environment. |
-| **Variables** | **Set variable** | Gives a variable a value for this run. |
-| **Variables** | **Get variable** | Reads a variable's current value. |
+| **Variables** | **Set variable** | Changes a variable's value partway through the run. |
+| **Variables** | **Get variable** | Reads a variable so a condition can branch on it. |
 | **Variables** | **Search & replace** | Changes the inputs of one or more scenario or test steps below it. |
 | **Logic** | **Condition** | Picks one of two paths, from a result or a variable comparison. |
 
@@ -65,10 +65,10 @@ A Windows test needs credentials before it can be added. When you pick one, the 
 
 ## Variable steps
 
-**Set variable** and **Get variable** carry business data through a flow. They use the same variables as your tests.
+Your tests already share variables, so a value one test saves is there for the next without any flow step. The variable steps do two other jobs:
 
-- **Set variable** writes a value for this run only.
-- **Get variable** reads the value as it stands at that point in the run.
+- **Set variable** changes a value partway through the run, for example to run the same test for a different legal entity or test user.
+- **Get variable** reads a value so a condition can branch on it.
 
 A variable holds either free text or a file. Free text can be a secret, such as a password, which stays masked. See [Conditions, variables and replacements](logic-variables-replacements.md) for the detail.
 
@@ -110,7 +110,7 @@ Typical uses:
 
 - create a customer, then place an order for that customer
 - post an invoice, then check the posted document
-- set a variable, then read it further down
+- set the legal entity, then run the test that uses it
 
 ### Parallel
 
