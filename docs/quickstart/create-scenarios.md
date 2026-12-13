@@ -1,6 +1,6 @@
 # Create scenarios
 
-Scenarios are a handy way of defining your processes or test flows into groups of tests that can be run in one click, or scheduled. Other tools sometimes call these **test plans** or **run sheets**.
+A scenario groups tests into one ordered list that you can run in one click, or on a schedule. Other tools sometimes call these **test plans** or **run sheets**.
 
 Key points:
 
