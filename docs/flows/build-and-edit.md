@@ -25,7 +25,7 @@ Use a scenario step to reuse a whole group of tests.
 
 1. Add **Scenario**.
 2. Choose a scenario from your library.
-3. Under **If it fails**, choose **Continue flow** or **Stop flow**.
+3. Under **If it fails**, choose **Continue flow** or **Stop flow**. **Stop flow** is the default.
 
 ![Step settings for a scenario: the chosen scenario with a Swap link, the If it fails choice, and Delete step.](../assets/img/flows-scenario-settings.png)
 
@@ -43,9 +43,7 @@ The card shows how many tests the scenario holds, for example **Show 3 tests**. 
 
 ### Scenario copies and library changes
 
-A flow keeps its own copy of the scenario's test setup. If someone later changes the scenario in the library, the flow behaves the same as before.
-
-When you use **Swap** to choose a scenario again, the step takes a fresh copy of the whole scenario. Any changes you made to that step inside the flow are replaced, so check the test count and settings afterwards.
+A flow keeps its own copy of the scenario's test setup, so later changes to the scenario in your library do not affect it. Choosing the scenario again with **Swap** takes a fresh copy and replaces any changes you made to that step in the flow.
 
 ## Test step
 
@@ -55,7 +53,7 @@ Use a test step when you need one test rather than a whole scenario.
 2. In the picker, choose the application and environment.
 3. Choose a test, then select **Use Test**.
 4. For a browser test, choose **Chrome** or **Edge**.
-5. Choose **Continue flow** or **Stop flow**.
+5. Choose **Continue flow** or **Stop flow**. **Stop flow** is the default.
 
 ![Step settings for a test: the chosen test with a Swap link, the browser choice, If it fails, and Delete step.](../assets/img/flows-test-settings.png)
 
@@ -65,12 +63,10 @@ A Windows test needs credentials before it can be added. When you pick one, the 
 
 ## Variable steps
 
-Your tests already share variables, so a value one test saves is there for the next without any flow step. The variable steps do two other jobs:
+- **Set variable** changes a variable's value partway through the run.
+- **Get variable** reads a variable so a condition can branch on it.
 
-- **Set variable** changes a value partway through the run, for example to run the same test for a different legal entity or test user.
-- **Get variable** reads a value so a condition can branch on it.
-
-A variable holds either free text or a file. Free text can be a secret, such as a password, which stays masked. See [Conditions, variables and replacements](logic-variables-replacements.md) for the detail.
+See [Variables in a flow](logic-variables-replacements.md#variables-in-a-flow).
 
 ## Search & replace step
 
@@ -79,7 +75,7 @@ Put **Search & replace** directly above the scenario or test whose inputs you wa
 - **Next step**: only the scenario or test directly below it.
 - **Every step below**: every later scenario and test, on every path.
 
-It changes the inputs for this run. The original test in your library is not touched.
+A **Next step** rule collapses into the top of the card below it. See [Search & replace](logic-variables-replacements.md#search-replace) for the rest.
 
 ## Condition step
 
@@ -87,8 +83,6 @@ A condition must sit directly below one of these:
 
 - a **Scenario** or **Test**, which gives **Passed** and **Failed** paths
 - a **Get variable** step, which gives **True** and **False** paths after a comparison
-
-Only one path runs. A condition cannot follow **Start**, **Set variable**, **Search & replace** or another condition.
 
 If the step already has steps below it when you add a condition, the menu asks what to do with them:
 
@@ -137,10 +131,10 @@ Open a card's **…** menu, or right-click the card.
 |---|---|
 | **Insert before** | Inserts a new step between this card and the one above. |
 | **Insert after** | Inserts a new step between this card and the steps below it. |
-| **Run** | Runs this step, or everything from here down. See [Run part of a flow while building](#run-part-of-a-flow-while-building). |
-| **Add comment** | Pins a note to the card. See [Add a comment to a step](collaborate-and-manage.md#add-a-comment-to-a-step). |
-| **Change test…** | Picks a different test. The ⇄ button on the card does the same. For a scenario, use **Swap** in **Step settings**. |
-| **Open test** | Opens the test in your library in a new tab. |
+| **Run** | Runs this step, or everything from here down. See [Run part of a flow](run-schedule-results.md#run-part-of-a-flow). |
+| **Add comment** | Pins a note to the card. Becomes **View comments** once the step has one. See [Add a comment to a step](collaborate-and-manage.md#add-a-comment-to-a-step). |
+| **Change test…** / **Change scenario…** | Picks a different test or scenario. The ⇄ button on the card and **Swap** in **Step settings** do the same. |
+| **Open test** / **Open scenario** | Opens it in your library in a new tab. |
 | **Move to … branch** | Moves the first step of a condition path to the other path. |
 | **Duplicate** | Places a copy beside the original. Comments are not copied. |
 | **Delete** | Removes the card and reconnects the steps below it. You can also use **Delete step** at the bottom of **Step settings**. |
@@ -148,18 +142,7 @@ Open a card's **…** menu, or right-click the card.
 Deleting a condition, or a step with work below it, asks for confirmation first. For eight seconds afterwards you can select **Undo**, or press ++ctrl+z++ on Windows or ++cmd+z++ on macOS.
 
 !!! note "Deleting a condition joins both paths"
-    The steps from both paths become part of the main flow. Check their Series or Parallel order before the next run.
-
-## Run part of a flow while building
-
-Open the **…** menu on any card except a condition, then select **Run**.
-
-- **Run step** runs only that card.
-- **Run from here** runs that card and everything below it.
-
-The saved flow is not changed. The usual readiness checks still apply, and the result opens in a new tab.
-
-This saves you repeating a long setup each time you test a new section. Make sure the step you start from does not need data that an earlier, skipped step would have created.
+    The confirmation reads **Removing this condition runs both branches**. The steps from both paths become part of the main flow, so check their Series or Parallel order before the next run.
 
 ## Select and delete several steps
 
@@ -195,8 +178,6 @@ If a scenario, test, variable, application, environment or Microsoft login user 
 - the card shows **Missing from library**
 - the flow stays saved, so you can repair it
 - **Run readiness** blocks the flow until you use **Swap** or **Choose** to pick a replacement
-
-Deleting a flow does not delete the tests or scenarios it uses.
 
 ---
 

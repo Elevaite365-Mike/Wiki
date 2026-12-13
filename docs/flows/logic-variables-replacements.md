@@ -10,7 +10,7 @@ Start from the business rule you want to express, then use the simplest step tha
 
 ## Conditions
 
-A condition checks the step directly above it and sends the flow down one of two paths.
+A condition checks the step directly above it and sends the flow down one of two paths. Only the chosen path runs. Steps on the other path are recorded as skipped, so the result shows why they did not run.
 
 !!! info "Not the same as a test conditional"
     This page is about branching between scenarios and tests in a flow. To branch inside a single test, see [Conditionals](../tests/conditionals.md).
@@ -26,8 +26,7 @@ The condition appears at the bottom of that card as **Passed or failed?**. There
 
 ![A scenario card with a Passed or failed? row, and a + under each of the Passed and Failed paths.](../assets/img/flows-condition-result.png)
 
-!!! warning "Let the failure reach the condition"
-    In the scenario or test settings, choose **Continue flow** under **If it fails**. With **Stop flow**, nothing new starts after the failure, so the **Failed** path never runs.
+For the **Failed** path to run, set **If it fails** to **Continue flow** on the step above. See [Continue or stop after a failure](build-and-edit.md#continue-or-stop-after-a-failure).
 
 ```text
 Create invoice (test)
@@ -63,14 +62,6 @@ Get variable: Order total
   └─ False                      → Continue standard process
 ```
 
-### Add steps to a path
-
-Select the **+** under the path label and add a step as usual. Either path can be left empty.
-
-Only the chosen path runs. Steps on the other path are recorded as skipped, so the result shows why they did not run.
-
-To move the first step of a path to the other side, use its **…** menu.
-
 ### Remove a condition
 
 Select **Remove conditional** from the condition's menu. elevaite365 warns you that both paths will run once the condition is gone. Check their Series or Parallel order before the next run.
@@ -78,11 +69,6 @@ Select **Remove conditional** from the condition's menu. elevaite365 warns you t
 ## Variables in a flow
 
 Variables are already shared between your tests. If a *Create customer* test saves the customer number to a variable, and a *Create sales order* test uses the same variable, the two are linked wherever they run. A flow does not change that, and you do not need a flow step to hand a value from one test to the next. See [Variables](../commands/variables.md) for how tests set and use them.
-
-Flows add two steps on top:
-
-- **Set variable** changes a variable's value partway through a run, so the tests after it run with a different configuration.
-- **Get variable** reads a variable so a condition can choose a path from its value.
 
 ### Where variables live
 
@@ -114,8 +100,6 @@ The card then reads as a sentence, such as **Set** `Float variable` **to** `123`
 
 ![A Set variable card that sets Float variable to 123.](../assets/img/flows-set-variable.png)
 
-A variable holds either free text or a file. A secret, such as a password, is free text that stays masked.
-
 ### Text value
 
 Type the text, or insert another text variable into it:
@@ -135,9 +119,6 @@ Choose **File**, then upload the file the later steps need. Use the file link in
 A secret cannot be typed or shown in a flow. Choose **Copy value from** and pick an existing secret variable from the same application and environment.
 
 The secret is masked everywhere in the flow: the editor, logs, results, exports, conditions and **Search & replace**.
-
-!!! warning "Keep sensitive data out of text variables"
-    Use a secret variable for passwords, access tokens and other protected values. Text variables are visible in step settings and results.
 
 ## Get variable
 
@@ -165,7 +146,7 @@ You can insert text variables into:
 
 - **Set variable** text values
 - comparison values on a condition
-- the **Find** and **Replace with** fields of **Search & replace**
+- the **Replace with** field of **Search & replace**
 
 Secret and file variables cannot be inserted into text. To check whether one is available, use a condition with **Is empty** or **Is not empty**.
 
@@ -173,13 +154,15 @@ Secret and file variables cannot be inserted into text. To check whether one is 
 
 **Search & replace** changes inputs just before a scenario or test runs. Use it when the same library test needs different data on different paths, in different environments, or for different business cases.
 
-### Replace text or insert a variable
+### Replace a variable, environment or authentication
 
 1. Add **Search & replace** above the scenario or test you want to change.
-2. In **Find**, enter the text to look for, or insert a text variable.
-3. In **Replace with**, enter the new text, or insert a text variable.
+2. In **Find**, choose a variable, environment or authentication from the picker. **Find** does not accept typed text.
+3. In **Replace with**, type the new value or insert a text variable.
 4. Select **Add rule** for each extra replacement.
 5. Under **Applies to**, choose **Next step** or **Every step below**.
+
+<!-- TODO: Confirm with the dev what step 3 looks like when Find is an environment or an authentication. Only a variable has been tested. -->
 
 Every match in the affected scenario and test inputs is replaced. The card lists each rule and its scope, for example **All occurrences, in the next step**.
 
@@ -187,8 +170,8 @@ Every match in the affected scenario and test inputs is replaced. The card lists
 
 | Find | Replace with |
 |---|---|
-| `DEFAULT-CUSTOMER` | `{{Customer account}}` |
-| `USMF` | `DEMF` |
+| `{{Customer account}}` | `CUST-001` |
+| `{{Legal entity}}` | `DEMF` |
 
 ### Change the Microsoft login user
 
@@ -222,14 +205,6 @@ Set variable: Legal entity = USMF
 
 The test reads the **Legal entity** variable as it always does. The flow just changes the value between the two runs.
 
-### Branch on an amount
-
-```text
-Get variable: Invoice total
-  ├─ True when value > 5000 → Manager approval
-  └─ False                  → Automatic posting
-```
-
 ### Use a different test user on one path
 
 ```text
@@ -239,15 +214,6 @@ Get variable: Region
        │            └─ EU scenario
        └─ False → Standard scenario
 ```
-
-## Rules to remember
-
-- Never type a password or token into an ordinary text field.
-- Keep steps that depend on a variable in Series.
-- If parallel steps write to the same variable, the last one to finish wins.
-- Choose variables from the same environment as the step that uses them.
-- Secret and file values cannot appear as text or in **Search & replace**.
-- A missing variable blocks the run until you replace it.
 
 ---
 

@@ -24,8 +24,6 @@ elevaite365 checks the flow first. This is the **Run readiness** check, and it l
 | **Warning** | The flow can run, but the result may depend on timing or scope. | Read the warning. You can still run if nothing is blocking. |
 | **Ready to run** | Every step passed the check. | The run can be queued. |
 
-The warning you will see most is two parallel paths writing to the same variable. The last one to finish wins.
-
 ## Run the whole flow
 
 From the editor:
@@ -46,6 +44,8 @@ Open a step's **…** menu, then **Run**.
 - **Run step** runs only that card.
 - **Run from here** runs that card and everything below it.
 
+The saved flow is not changed. The readiness check still applies, and the result opens in a new tab. This saves repeating a long setup while you test a new section.
+
 A condition cannot run on its own. If the step needs setup or variable values from earlier in the flow, run from an earlier step.
 
 A **Search & replace** step set to **Next step** directly above the selected step is included automatically.
@@ -54,8 +54,7 @@ A **Search & replace** step set to **Next step** directly above the selected ste
 
 Open a live result and select **Stop flow**.
 
-!!! note "Two things called Stop flow"
-    This button stops a run that is already going. The **Stop flow** option under **If it fails** is a step setting that ends the run when that step fails. They are separate controls.
+This button is separate from the **Stop flow** setting under **If it fails**, which ends a run when that step fails.
 
 When you stop a run:
 
@@ -89,15 +88,14 @@ Before you save, the summary shows the repeat pattern and the next run time, for
 
 ![The Schedule a run window set to weekly on Mondays at 9:00, with the next run shown underneath.](../assets/img/flows-schedule.png)
 
-!!! tip "Pick the timezone on purpose"
-    The schedule keeps the timezone you choose. That matters when your team and the system you are testing are in different regions, or when daylight saving starts or ends.
+The schedule keeps the timezone you choose.
 
 ### View and manage schedules
 
 1. In the **Scenarios** area, select **Scheduled**.
 2. In the left panel, choose **All Schedules**, **Flows** or **Scenarios**.
 3. Search by schedule name, or by the person who created it.
-4. Use the row actions to edit, pause, resume or delete a schedule.
+4. Use the row actions to edit or delete a schedule, and the **Active** toggle to pause or resume it.
 
 Active schedules come first, soonest next run at the top. Paused and finished schedules follow.
 
@@ -185,7 +183,7 @@ Each rule, its scope, and how many replacements it made.
 
 ### Comments
 
-A result keeps the comments as they were when the run started. Deleting a comment from the flow later does not remove it from past results.
+A result keeps the comments as they were when the run started. See [Comments in copies and results](collaborate-and-manage.md#comments-in-copies-and-results).
 
 ## Refresh a live result
 

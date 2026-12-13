@@ -35,32 +35,20 @@ Select **From a scenario**, choose the scenario that creates the purchase order,
 !!! note "Blank canvas"
     Choose **Blank canvas** to add every step yourself. The editor opens with only the **Start** card.
 
-## 3. Learn the editor
-
-Read the canvas from **Start** downwards.
-
-| Area | What you do there |
-|---|---|
-| **Toolbar** | See save status, refresh, open more actions, view **Run History**, run the flow, or create another flow. |
-| **Canvas** | Follow the lines to see what runs next. Drag to move around. Zoom with the controls at the lower left. |
-| **Step card** | Select a card to open its settings. Use **…** for actions such as **Run**, **Duplicate** or **Delete**. |
-| **+** | Add the next step. |
-| **Step settings** | Choose the library item and options for the selected card. |
-
-Here is a real flow with three tests running in parallel and a fourth after one of them:
+## 3. Find your way around the editor
 
 ![A flow in the editor. The toolbar runs along the top, and test cards hang below Start.](../assets/img/flows-editor.png)
 
-Changes save automatically. Wait for **Saved** in the toolbar before you leave the page.
+Read the canvas from **Start** downwards. [Build and edit a flow](build-and-edit.md) covers every part of the editor.
 
 ## 4. Check the scenario step
 
 Select the scenario card. In **Step settings**:
 
 1. Confirm it shows the right scenario.
-2. Under **If it fails**, select **Continue flow**.
+2. Under **If it fails**, select **Continue flow**. It defaults to **Stop flow**.
 
-This matters because the next step is a condition. **Continue flow** lets a failed result reach the condition, which can then send it down the **Failed** path. With **Stop flow**, the run ends at the failure and the **Failed** path never starts.
+With **Stop flow**, a failure ends the run and the condition's **Failed** path never starts. See [Continue or stop after a failure](build-and-edit.md#continue-or-stop-after-a-failure).
 
 ## 5. Add a condition
 
@@ -68,8 +56,6 @@ This matters because the next step is a condition. **Continue flow** lets a fail
 2. Under **Logic**, select **Condition**.
 
 A **Passed or failed?** row appears at the bottom of the scenario card, with **Passed** on the left and **Failed** on the right. Each path has its own **+**.
-
-A condition directly below a scenario or test checks that step's result on its own. There is nothing to configure.
 
 ![A scenario card with a Passed or failed? row, and a + under each of the Passed and Failed paths.](../assets/img/flows-condition-result.png)
 
@@ -80,20 +66,11 @@ A condition directly below a scenario or test checks that step's result on its o
 3. In the test picker, choose the application and environment, then the approval test.
 4. Select **Use Test**.
 5. In **Step settings**, choose **Chrome** or **Edge** if it is a browser test.
-6. Under **If it fails**, choose **Stop flow**.
+6. Leave **If it fails** on **Stop flow**.
 
 Leave the **Failed** path empty. If the scenario fails, the approval test does not run.
 
-## 7. Check the flow is ready
-
-Before the first run, look over each card:
-
-- No card says **Choose a scenario**, **Choose a test** or **Missing from library**.
-- The scenario uses **Continue flow**, so its **Failed** path can be reached.
-- The test has the right application, environment and browser.
-- The toolbar shows **Saved**.
-
-## 8. Run the flow
+## 7. Run the flow
 
 1. Select **Run** in the toolbar.
 2. elevaite365 checks the flow before starting it.
@@ -102,7 +79,7 @@ Before the first run, look over each card:
 
 The run carries on in the background, so you can keep working.
 
-## 9. Read the result
+## 8. Read the result
 
 The result has the same layout as the editor, with an outcome on each card.
 
@@ -112,8 +89,6 @@ The result has the same layout as the editor, with an outcome on each card.
 - Select the condition to see which path it took.
 - Select the **Passed** or **Failed** badge on the approval test to open its test result, and its video when there is one.
 - Once the run finishes, use **Export** to download a PDF or Word report.
-
-If the scenario failed, the approval test shows as skipped. That is expected. The flow took the **Failed** path.
 
 ## Your finished flow
 

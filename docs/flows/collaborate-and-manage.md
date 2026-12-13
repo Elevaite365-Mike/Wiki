@@ -4,9 +4,7 @@ Flows are shared with everyone in your organisation. You can sort them into fold
 
 ## Who can do what
 
-Every role can create, edit, run and delete any flow, and delete any flow run, including ones someone else made. That applies to Owners, Admins and Members alike. See [Roles](../quickstart/setup-your-team.md#roles).
-
-Comments are the exception. Only the person who wrote a comment can delete it.
+Every role (Owner, Admin and Member) can create, edit, run and delete any flow, and delete any flow run, whoever made it. See [Roles](../quickstart/setup-your-team.md#roles).
 
 ## Add a comment to a step
 
@@ -20,7 +18,7 @@ Use comments for business context, review questions, or evidence that belongs wi
 
 Press ++shift+enter++ for a new line. A comment can hold up to six PNG, JPEG, WebP or GIF photos.
 
-A numbered pin appears on the card. Select it to read the thread.
+A pin with your initials appears on the card, and the toolbar comment button shows the count. Select the pin to read the thread.
 
 ### Show or hide comment pins
 
@@ -44,18 +42,14 @@ Comments cannot be edited. If a note is wrong, delete it and post a corrected on
 
 ## Edit at the same time as someone else
 
-When someone else has the same flow open, elevaite365 tells you.
+If the flow is open in another tab, window or device, a banner tells you.
 
-Changes are not merged. If the other person saves first, your screen shows **This flow is outdated** and the canvas locks. Then:
+Changes are not merged. If the other copy saves first, your screen shows **This flow is outdated** and the canvas locks. Then:
 
 1. Stop editing.
 2. Select **Refresh flow**.
 3. Look over what they changed.
 4. Make your change again if it is still needed.
-
-This stops an old browser tab from quietly overwriting newer work.
-
-Before two people edit the same flow, agree who is making structural changes.
 
 ## Organise flows
 
@@ -68,7 +62,7 @@ The left panel holds your flow folders.
 
 ## Rename, duplicate and delete a flow
 
-Open **More actions** in the editor toolbar.
+Open **More actions** in the editor toolbar. The flows list has the same actions on each row.
 
 ### Rename
 

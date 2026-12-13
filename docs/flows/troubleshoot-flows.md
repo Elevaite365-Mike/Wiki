@@ -1,132 +1,100 @@
 # Troubleshoot flows
 
-Use this page when a flow will not run, takes a path you did not expect, or gives a strange result. Start from the exact message shown in the editor or the result.
+Find the message or symptom you are seeing. Each entry gives the likely cause, the fix, and where to read more.
 
 ## The Run button is greyed out
 
-**Likely cause:** the flow has nothing in it but **Start**.
+**Cause:** the flow has nothing in it but **Start**.
 
-**Fix:** add at least one step. A flow needs work to do before it can run.
+**Fix:** add at least one step. See [Add a step](build-and-edit.md#add-a-step).
 
 ## Run readiness says a step needs attention
 
-**Likely cause:** a required setting is empty.
+**Cause:** a required setting is empty, such as the test, environment, browser, Windows credentials or variable.
 
-**Fix:** select the problem in the **Run readiness** panel. elevaite365 opens the card and puts you in the field that needs fixing. The usual gaps are:
-
-- the scenario or test
-- the application or environment
-- the browser, or the Windows credentials
-- the variable, or its value
-- the value a condition compares against
-- a **Search & replace** rule, or a step for it to change
+**Fix:** select the problem in the **Run readiness** panel to jump to the field. See [Before a run starts](run-schedule-results.md#before-a-run-starts).
 
 ## A card says "Missing from library"
 
-**Likely cause:** the item it points at was deleted, moved somewhere you cannot access, or is no longer available.
+**Cause:** the item it points at was deleted, or you can no longer access it.
 
-**Fix:** select the card, then use **Swap** or **Choose** to pick a replacement. Check the application and environment before you run.
+**Fix:** use **Swap** or **Choose** on the card to pick a replacement. See [Missing library items](build-and-edit.md#missing-library-items).
 
 ## The Failed path never runs
 
-**Likely cause:** the scenario or test above the condition is set to **Stop flow**.
+**Cause:** the step above the condition is set to **Stop flow**, which is the default.
 
-**Fix:** change **If it fails** to **Continue flow**. The failure then reaches the condition, which can send it down the **Failed** path.
+**Fix:** change **If it fails** to **Continue flow**. See [Continue or stop after a failure](build-and-edit.md#continue-or-stop-after-a-failure).
 
 ## A condition says it needs a step above it
 
-**Likely cause:** the condition is no longer directly below a scenario, test or **Get variable** step.
+**Cause:** the condition is no longer directly below a scenario, test or **Get variable** step.
 
-**Fix:** delete the condition and add it again in the right place, or move the steps around it so the thing being checked sits directly above.
-
-- A condition on a result follows a scenario or test.
-- A condition on a variable follows **Get variable**.
+**Fix:** delete the condition and add it again in the right place. See [Condition step](build-and-edit.md#condition-step).
 
 ## A number comparison is blocked
 
-**Likely cause:** **Is greater than**, **Is less than** or a similar comparison has text that is not a number.
+**Cause:** **Is greater than**, **Is less than** or a similar comparison has text that is not a number.
 
-**Fix:** enter a number, or insert a text variable that will hold a number when the flow runs.
+**Fix:** enter a number, or insert a text variable that will hold one. See [Condition on a variable](logic-variables-replacements.md#condition-on-a-variable).
 
 ## A secret or file cannot be compared
 
-**Likely cause:** protected values cannot be shown or put into text.
+**Cause:** protected values cannot be shown or put into text.
 
-**Fix:** use **Is empty** or **Is not empty**. They tell you whether the value is there without revealing it.
+**Fix:** use **Is empty** or **Is not empty**. See [Insert a variable reference](logic-variables-replacements.md#insert-a-variable-reference).
 
 ## A variable has the wrong value
 
-Work through these:
+Check that:
 
-1. The variable comes from a different environment than the step that uses it.
-2. Two parallel paths write to the same variable, and the last one to finish wins.
-3. The steps should be in Series, because a later step needs the earlier value.
-4. **Set variable** only changes the value for that run. It does not change the value stored in your library.
-5. The variable was renamed. The flow still finds it by its ID, but check the reference it shows.
+1. the variable comes from the same environment as the step that uses it
+2. two parallel paths are not writing to the same variable, since the last one to finish wins
+
+See [Variables in a flow](logic-variables-replacements.md#variables-in-a-flow).
 
 ## Search & replace changed nothing
 
 Check that:
 
-- the **Find** text matches the scenario or test input exactly
+- the scenario or test actually uses the variable, environment or authentication chosen in **Find**
 - the **Search & replace** card sits above a scenario or test
 - with **Next step**, the step you want to change is directly below
 - with a target further down or on a later path, you chose **Every step below**
-- any text variables you inserted have values in the same application and environment
 - the Microsoft login user you chose still exists
 
-The finished result shows how many replacements each rule made.
+The finished result shows how many replacements each rule made. See [Search & replace](logic-variables-replacements.md#search-replace).
 
 ## The flow stopped earlier than expected
 
-Open the result and select the last failed scenario or test.
+**Cause:** a step set to **Stop flow** failed, which shows as **Stopped early**, or someone stopped the live run, which shows as **Cancelled**.
 
-- If its **If it fails** setting was **Stop flow**, the result shows **Stopped early** and later steps are skipped.
-- If someone selected **Stop flow** on the live result, it shows **Cancelled**.
-- Steps already running in parallel can finish after the stop.
+**Fix:** open the result and select the last failed step. See [Result statuses](run-schedule-results.md#result-statuses).
 
 ## A scheduled run says "Not started"
 
-**Likely cause:** the readiness check found a blocking problem at the scheduled time.
+**Cause:** the readiness check found a blocking problem at the scheduled time.
 
-**Fix:**
-
-1. Open the **Not started** result.
-2. Select each highlighted card to read why.
-3. Open the flow and fix the setting or missing item.
-4. Run it once by hand to check it is ready.
-
-A repeating schedule tries again at its next run time. A one-off schedule does not retry.
+**Fix:** open the result, read the reason on each highlighted card, fix the flow, then run it once by hand. See [If a scheduled flow is not ready](run-schedule-results.md#if-a-scheduled-flow-is-not-ready).
 
 ## The flow shows "Save failed"
 
-**Likely cause:** a network problem, lost access, or a save the server rejected.
-
 **Fix:**
 
-1. Keep the tab open.
-2. Check your connection, and that you can still access the flow.
-3. Make the change again.
-4. Wait for **Saved** before you run or close the tab.
-5. If someone else saved first, refresh when the outdated message appears.
+1. Check your connection.
+2. Make the change again and wait for **Saved**.
 
-A change that did not save will not be in the next run.
+See [Saving and refreshing](build-and-edit.md#saving-and-refreshing).
 
 ## The editor asks for a larger window
 
-The editor needs a browser window at least 720 pixels wide.
+**Cause:** the editor needs a browser window at least 720 pixels wide.
 
-**Fix:** widen the window, close a side panel, zoom the browser out, or switch to a desktop. The message has a link back to the flows list.
+**Fix:** widen the window or switch to a desktop. See [Move around the canvas](build-and-edit.md#move-around-the-canvas).
 
 ## A result is missing after deleting a flow
 
-Deleting a flow keeps its past results. In **Results**:
-
-1. clear any filter for that flow's run history
-2. search for the flow's old name
-3. look for the **Deleted Flow** badge
-
-If someone deleted the result itself, it cannot be restored.
+Past results stay, marked **Deleted Flow**. A deleted result cannot be restored.
 
 ## Get more help
 
