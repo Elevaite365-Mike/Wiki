@@ -46,7 +46,9 @@ Read the canvas from **Start** downwards. [Build and edit a flow](build-and-edit
 Select the scenario card. In **Step settings**:
 
 1. Confirm it shows the right scenario.
-2. Under **If it fails**, select **Continue flow**. It defaults to **Stop flow**.
+2. Under **If it fails**, select **Continue flow**.
+
+**If it fails** defaults to **Stop flow**.
 
 With **Stop flow**, a failure ends the run and the condition's **Failed** path never starts. See [Continue or stop after a failure](build-and-edit.md#continue-or-stop-after-a-failure).
 

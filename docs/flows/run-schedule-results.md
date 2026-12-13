@@ -54,7 +54,7 @@ A **Search & replace** step set to **Next step** directly above the selected ste
 
 Open a live result and select **Stop flow**.
 
-This button is separate from the **Stop flow** setting under **If it fails**, which ends a run when that step fails.
+This button is separate from the **Stop flow** option under **If it fails**.
 
 When you stop a run:
 
@@ -119,35 +119,11 @@ A scheduled flow with no steps records **Nothing to run**, with the same rules f
 
 ## Find flow results
 
-Select **Results** in the top navigation. Flow runs show a flow icon and the flow's name.
-
-From the editor, **Run History** opens **Results** filtered to that flow.
-
-Each row shows:
-
-- the flow name
-- the status, with passed, failed and skipped counts
-- when it started
-- how long it took
-- who ran it
-- buttons to star or delete the result
-
-If the flow has since been deleted, its results stay and show **Deleted Flow**.
+Flow runs appear under **Results** in the top navigation, with a flow icon. In the editor, **Run History** opens **Results** filtered to that flow. See [Review results](../results/index.md).
 
 ## Result statuses
 
-| Status | Meaning |
-|---|---|
-| **Queued** | Waiting to start. |
-| **Running** | One or more steps are in progress. |
-| **Passed** | No test failed. |
-| **Failed** | At least one test failed. |
-| **Stopped early** | A step set to **Stop flow** under **If it fails** failed, so later work never started. |
-| **Cancelled** | Someone stopped the live run. |
-| **Error** | elevaite365 could not finish the run because of an execution error. |
-| **Not started** | A scheduled run was blocked by the readiness check. |
-
-The passed and failed counts are per test, not per step. A scenario with three tests adds three outcomes.
+See [Status definitions](../results/index.md#status-definitions). The passed and failed counts are per test, not per step.
 
 ## Read the visual result
 
@@ -199,9 +175,9 @@ Once the run has finished:
 
 The report follows the flow as it ran, with each step's result. Protected values stay masked or are left out.
 
-## Star a result
+## Save a result
 
-Select the star on a row to add the result to your **Starred** view, the same as for scenario results. Stars are personal.
+Select the star on a row to save the result. Saved results appear under **My Saved Results** and are not auto-deleted after 90 days. See [Review results](../results/index.md#results-are-deleted-after-90-days).
 
 ## Delete a result
 

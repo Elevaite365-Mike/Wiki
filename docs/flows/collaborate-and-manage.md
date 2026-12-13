@@ -18,7 +18,7 @@ Use comments for business context, review questions, or evidence that belongs wi
 
 Press ++shift+enter++ for a new line. A comment can hold up to six PNG, JPEG, WebP or GIF photos.
 
-A pin with your initials appears on the card, and the toolbar comment button shows the count. Select the pin to read the thread.
+A pin with your initials appears on the card, and the comment button in the toolbar shows the count. Select the pin to read the thread.
 
 ### Show or hide comment pins
 
@@ -62,7 +62,11 @@ The left panel holds your flow folders.
 
 ## Rename, duplicate and delete a flow
 
-Open **More actions** in the editor toolbar. The flows list has the same actions on each row.
+Open **More actions** in the editor toolbar. Each row in the flows list has the same actions.
+
+To schedule from the list, tick a flow and open **More** (⋮), then **Create Schedule**, or use the calendar button on its row.
+
+<!-- CONFIRM: Create Schedule in the More menu was greyed out with two flows ticked. Confirm it is enabled with exactly one ticked. -->
 
 ### Rename
 

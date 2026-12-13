@@ -44,7 +44,7 @@ When looping over fields, always set a maximum limit. It's the difference betwee
 
 ## Schedule your end-to-end tests
 
-Set your full end-to-end [scenarios](../quickstart/create-scenarios.md) to run on a recurring schedule. Then you only need to check results periodically to know your processes still work.
+Set your full end-to-end [scenarios](../scenarios/index.md) to run on a recurring schedule. Then you only need to check results periodically to know your processes still work.
 
 ## Group cross-application tests into scenarios
 

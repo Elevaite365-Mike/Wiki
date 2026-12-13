@@ -4,7 +4,7 @@ Three kinds of step let a flow make decisions and change its configuration as it
 
 - **Condition** picks which path runs.
 - **Set variable** changes a variable partway through a run. **Get variable** reads one so a condition can branch on it.
-- **Search & replace** changes a scenario's or test's inputs for this run.
+- **Search & replace** swaps a variable, environment, authentication or Microsoft login user in the scenarios and tests below it, for this run.
 
 Start from the business rule you want to express, then use the simplest step that does it.
 
@@ -152,7 +152,7 @@ Secret and file variables cannot be inserted into text. To check whether one is 
 
 ## Search & replace
 
-**Search & replace** changes inputs just before a scenario or test runs. Use it when the same library test needs different data on different paths, in different environments, or for different business cases.
+**Search & replace** replaces a variable, environment, authentication or Microsoft login user just before a scenario or test runs. It does not search for arbitrary text. Use it when the same library test needs different data on different paths, in different environments, or for different business cases.
 
 ### Replace a variable, environment or authentication
 
@@ -162,9 +162,9 @@ Secret and file variables cannot be inserted into text. To check whether one is 
 4. Select **Add rule** for each extra replacement.
 5. Under **Applies to**, choose **Next step** or **Every step below**.
 
-<!-- TODO: Confirm with the dev what step 3 looks like when Find is an environment or an authentication. Only a variable has been tested. -->
+<!-- CONFIRM with dev: what the Replace with field offers when Find is an environment or an authentication. Only a variable was tested. -->
 
-Every match in the affected scenario and test inputs is replaced. The card lists each rule and its scope, for example **All occurrences, in the next step**.
+Every use of the chosen item in the affected scenarios and tests is replaced. The card lists each rule and its scope, for example *All occurrences, in the next step*.
 
 ![A Search & replace card with two rules, above the test it changes.](../assets/img/flows-search-replace.png)
 

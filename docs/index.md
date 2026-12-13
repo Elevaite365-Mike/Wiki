@@ -42,6 +42,14 @@ New here? The quickstart takes you from an empty instance to a scheduled test.
 
     [:octicons-arrow-right-24: Build a flow](flows/index.md)
 
+-   :material-clipboard-check-outline:{ .lg .middle } **Results**
+
+    ---
+
+    Find any run of a test, scenario or flow, filter the list, open the detail, and save the results you need to keep.
+
+    [:octicons-arrow-right-24: Review results](results/index.md)
+
 -   :material-code-braces:{ .lg .middle } **Commands**
 
     ---
@@ -128,7 +136,7 @@ Eight habits that keep a suite trustworthy.
 
     Set your full scenarios to run on a recurring schedule, then just check in on the results.
 
-    [:octicons-arrow-right-24: Create scenarios](quickstart/create-scenarios.md)
+    [:octicons-arrow-right-24: Create scenarios](scenarios/index.md)
 
 -   **Use a flow when the process branches**
 
@@ -149,8 +157,9 @@ Eight habits that keep a suite trustworthy.
 - [Verification](commands/verification.md): every check available
 - [Loop](commands/loop.md): fields, ranges and data-driven runs
 - [Conditionals](tests/conditionals.md): branch a test instead of failing it
-- [Create scenarios](quickstart/create-scenarios.md): group and schedule tests
+- [Create scenarios](scenarios/index.md): group and schedule tests
 - [Create your first flow](flows/create-your-first-flow.md): connect tests into a business process
+- [Review results](results/index.md): find, filter and save run results
 - [Video library](help/videos.md): every demo, mapped to its article
 - [External API](api/index.md): trigger runs from CI/CD
 - [Endpoint reference](api/endpoints.md): every API path, by region

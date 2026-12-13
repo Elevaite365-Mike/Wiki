@@ -28,6 +28,29 @@ The dropdown lists your **internal templates**, the ones private to your instanc
 
 See [Templates](templates.md) for the difference between the two.
 
+## Choose the browser for a test
+
+In the test editor, the browser dropdown sits beside **Run**. Choose **Chrome** or **Edge**.
+
+The choice is saved with the test. It stays after a refresh and applies for everyone who opens the test.
+
+It is independent of the application's default browser. Changing the default does not change a test that has its own choice. See [Set the default browser](../quickstart/adding-applications.md#set-the-default-browser).
+
+<!-- CONFIRM: a new test starts on the application's default browser. -->
+<!-- CONFIRM: what the dropdown shows for a Windows desktop test. -->
+
+## Copy, paste and duplicate steps
+
+1. Tick the checkbox beside each step you want.
+2. Right-click a step and choose **More** → **Copy Selection**. A **Steps copied to clipboard** message confirms it.
+3. Right-click where you want them and choose **More** → **Paste**.
+
+<!-- CONFIRM: where pasted steps land relative to the step you right-click, and whether Paste works across tests. -->
+
+To copy a step in place, right-click it and choose **Duplicate**.
+
+After **Copy Selection** or **Duplicate**, the ticks are cleared, so the next action does not apply to the old selection. This also applies to steps inside components, conditionals and loops.
+
 !!! tip "Run it three times before you call it ready"
     A test that passes once has proved very little. Run a new test three times and only sign it off when all three pass. Most flakiness shows up on the second or third run, and it is far cheaper to find now than in a nightly run. See [Tips & best practices](../help/tips.md#run-a-new-test-three-times-before-you-call-it-ready).
 

@@ -47,7 +47,7 @@ Welcome to elevaite365, the no-code companion for testing Microsoft Dynamics 365
 | 3 | **Get IT to enable access**: fixed IPs, three test accounts, optional TOTP | [IT access requirements](access-requirements.md) |
 | 4 | **Record your first test**: capture a business task, e.g. Create Sales Order | [Using the test recorder](../tests/test-recorder.md) |
 | 5 | **Run & review**: execute in the cloud and review the step-by-step result | [Create a test script](../tests/create-test-script.md) |
-| 6 | **Schedule & share**: set nightly regression runs and export reports | [Create scenarios](create-scenarios.md) |
+| 6 | **Schedule & share**: set nightly regression runs and export reports | [Create scenarios](../scenarios/index.md) |
 
 By the end you'll have a fully automated test guarding one of your critical processes. No code required.
 

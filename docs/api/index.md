@@ -77,7 +77,7 @@ To request an API key, or to rotate one you think has been exposed, contact your
 
 Everything in the API revolves around an `execution_id`.
 
-A **scenario** is a predefined test workflow built in elevaite365. See [Create scenarios](../quickstart/create-scenarios.md).
+A **scenario** is a predefined test workflow built in elevaite365. See [Create scenarios](../scenarios/index.md).
 
 An **execution** is a scheduled instance of that scenario.
 

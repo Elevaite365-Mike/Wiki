@@ -55,7 +55,7 @@
 : The check elevaite365 makes before a flow starts. Problems block the run. Warnings point out things to review. See [Before a run starts](../flows/run-schedule-results.md#before-a-run-starts).
 
 **Scenario**
-: A group of tests that can be run in one click or scheduled. Other tools call these test plans or run sheets. See [Create scenarios](../quickstart/create-scenarios.md).
+: A group of tests that can be run in one click or scheduled. Other tools call these test plans or run sheets. See [Create scenarios](../scenarios/index.md).
 
 **Series**
 : A flow setting that starts sibling steps one after another, in numbered order. Use it when a later step depends on an earlier one.

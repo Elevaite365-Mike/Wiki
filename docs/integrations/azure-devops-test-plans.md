@@ -2,6 +2,8 @@
 
 Connect elevaite365 to Azure DevOps Test Plans so scenario results are pushed automatically after each run, with pass and fail recorded against your Test Cases.
 
+Azure DevOps works with scenarios only. Flows are not supported yet.
+
 !!! info "Two Azure DevOps integrations"
     This page covers pushing **results into Test Plans**. Running scenarios **from a pipeline** is covered in [Azure DevOps pipelines](azure-devops.md). They work together, and most teams end up using both.
 
@@ -232,5 +234,5 @@ https://dev.azure.com/{org}/{project}/_settings/areas
 ## Related
 
 - [Azure DevOps pipelines](azure-devops.md), running scenarios from a pipeline
-- [Create scenarios](../quickstart/create-scenarios.md), building the scenarios you bind
+- [Create scenarios](../scenarios/index.md), building the scenarios you bind
 - [External API](../api/index.md), triggering runs without Azure DevOps

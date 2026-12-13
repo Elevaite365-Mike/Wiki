@@ -29,6 +29,18 @@ Include the following in your request and we can usually set it up without comin
 
 Once it's added, the application appears in the applications dropdown on the **Library** page, and you can get on with [adding environments](adding-environments.md) yourself.
 
+## Set the default browser
+
+1. On the **Library** page, open the **Application** dropdown.
+2. Hover the application and select **⋮**, then **Application Details**.
+3. Under **Default Browser**, choose **Chrome** or **Edge**.
+4. Select **Save**.
+
+Only admins can change the default browser. A test can still have its own browser, see [Choose the browser for a test](../tests/create-test-script.md#choose-the-browser-for-a-test).
+
+<!-- CONFIRM: which roles count as admin here (Owner, Admin, or both), and what "organisation or instance" means for a customer with several instances. -->
+<!-- CONFIRM: Application Details also shows three checkboxes (web-based application, External Integration, Supported Application) and the menu has Delete Application. The page currently says applications are managed by elevaite365 staff. Do not document these controls unless told to. -->
+
 ## Licensing
 
 Each application on your instance is covered by your licence. If you need to test something new (a different D365 module, a non-Microsoft system, or a Windows desktop application) talk to us first. It may already be covered, and if not we'll tell you what changes.

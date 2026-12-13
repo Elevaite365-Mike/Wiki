@@ -118,7 +118,7 @@ Single light scheme (`elevaite`), no dark mode. Change a colour in one place, th
 
 All 43 pages of the old wiki have been ported. Two things need your attention before publishing:
 
-**Missing screenshots.** Twelve images on the old wiki live under `/private/files/` and return 403 to anyone not logged in, they are broken on the old wiki too. Their places are marked with `<!-- TODO screenshot: ... -->` comments in the Markdown. Re-export and drop them into `docs/assets/img/`. Affected pages: `tests/test-recorder.md` (4), `quickstart/create-scenarios.md` (5), `commands/entering-data.md` (2), `commands/d365-finance-operations.md` (1). The five public images did port and are in place.
+**Missing screenshots.** Twelve images on the old wiki live under `/private/files/` and return 403 to anyone not logged in, they are broken on the old wiki too. Their places are marked with `<!-- TODO screenshot: ... -->` comments in the Markdown. Re-export and drop them into `docs/assets/img/`. Affected pages: `tests/test-recorder.md` (4), `scenarios/index.md` (5), `commands/entering-data.md` (2), `commands/d365-finance-operations.md` (1). The five public images did port and are in place.
 
 **A duplicated source page.** `/wiki/toggle-checkbox`, listed under D365 Finance & Operations, contained a verbatim copy of the Expand Or Collapse Section page, so there is no F&O Toggle Checkbox content to port. The Business Central `Toggle Checkbox (BC)` page exists and is ported; note its body described F&O rather than BC, and has been written up under Business Central to match where it sits in the old sidebar. Worth confirming.
 

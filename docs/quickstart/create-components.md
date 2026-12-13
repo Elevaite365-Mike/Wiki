@@ -22,4 +22,4 @@ A good example is a login component, where the username and password should alwa
 
 ---
 
-Next: [Create scenarios](create-scenarios.md)
+Next: [Create scenarios](../scenarios/index.md)

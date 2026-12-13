@@ -22,7 +22,7 @@ Reach for a flow when a process is more than a single list of tests. An order-to
 
 A flow reuses what is already in your library. You will normally need:
 
-- at least one [test](../tests/create-test-script.md), and often a [scenario](../quickstart/create-scenarios.md)
+- at least one [test](../tests/create-test-script.md), and often a [scenario](../scenarios/index.md)
 - the applications and environments those tests use
 - any [variables](../commands/variables.md) those tests use
 
@@ -38,6 +38,7 @@ Both run more than one test. They suit different jobs.
 | You want a quick end-to-end run. | You need to change a variable, such as the legal entity, partway through. |
 | Every run uses the tests exactly as they are. | You need different data or a different Microsoft login user on one path. |
 | One pass or fail for the list is enough. | You want to see the outcome of every decision and branch. |
+| You need to run it from Azure DevOps. | Flows cannot be run from Azure DevOps yet. |
 
 A flow can include a whole scenario as one step. That is usually the easiest way to extend a process you already have.
 
@@ -72,3 +73,4 @@ Work through the pages in this order:
 4. [Run, schedule and review results](run-schedule-results.md)
 5. [Collaborate and manage flows](collaborate-and-manage.md)
 6. [Troubleshoot flows](troubleshoot-flows.md)
+7. [Review results](../results/index.md)

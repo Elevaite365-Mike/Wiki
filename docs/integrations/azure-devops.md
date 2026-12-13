@@ -2,6 +2,8 @@
 
 Run elevaite365 scenarios from an Azure DevOps pipeline and get the results back as an Azure Test Plan.
 
+Azure DevOps works with scenarios only. Flows are not supported yet.
+
 The integration is three steps:
 
 1. [Install the elevaite365 Scenario Execution extension](#1-install-the-extension)
@@ -9,7 +11,7 @@ The integration is three steps:
 3. [Create a project and pipeline in Azure DevOps](#3-create-a-project-and-pipeline)
 
 !!! info "Two ways to reach elevaite365 from CI/CD"
-    This extension is the quickest route for Azure DevOps. If you are on a different CI system, or want more control over the flow, use the [External API](../api/index.md) directly.
+    This extension is the quickest route for Azure DevOps. If you are on a different CI system, or want more control over how runs start, use the [External API](../api/index.md) directly.
 
 !!! tip "Want results in Test Plans?"
     This page gets scenarios *running* from a pipeline. To push pass and fail results back into Azure DevOps **Test Plans**, also set up the [Test Plans integration](azure-devops-test-plans.md).
@@ -118,6 +120,6 @@ For control over which plan and suite results land in, and over how tests map to
 
 ## Related
 
-- [Create scenarios](../quickstart/create-scenarios.md), building the scenarios you export
+- [Create scenarios](../scenarios/index.md), building the scenarios you export
 - [Azure DevOps Test Plans](azure-devops-test-plans.md), pushing results back into Test Plans
 - [External API](../api/index.md), the underlying API the extension calls

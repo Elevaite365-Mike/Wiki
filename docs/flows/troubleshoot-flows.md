@@ -69,7 +69,7 @@ The finished result shows how many replacements each rule made. See [Search & re
 
 **Cause:** a step set to **Stop flow** failed, which shows as **Stopped early**, or someone stopped the live run, which shows as **Cancelled**.
 
-**Fix:** open the result and select the last failed step. See [Result statuses](run-schedule-results.md#result-statuses).
+**Fix:** open the result and select the last failed step. See [Status definitions](../results/index.md#status-definitions).
 
 ## A scheduled run says "Not started"
 
@@ -95,6 +95,8 @@ See [Saving and refreshing](build-and-edit.md#saving-and-refreshing).
 ## A result is missing after deleting a flow
 
 Past results stay, marked **Deleted Flow**. A deleted result cannot be restored.
+
+Results that were not saved are also removed automatically after 90 days. See [Review results](../results/index.md#results-are-deleted-after-90-days).
 
 ## Get more help
 

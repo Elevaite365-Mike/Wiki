@@ -12,7 +12,7 @@ Select the **+** below **Start**, below another step, or on a condition path. Th
 | **Run** | **Test** | Runs one test from a chosen application and environment. |
 | **Variables** | **Set variable** | Changes a variable's value partway through the run. |
 | **Variables** | **Get variable** | Reads a variable so a condition can branch on it. |
-| **Variables** | **Search & replace** | Changes the inputs of one or more scenario or test steps below it. |
+| **Variables** | **Search & replace** | Replaces a variable, environment, authentication or Microsoft login user in the scenario or test steps below it. |
 | **Logic** | **Condition** | Picks one of two paths, from a result or a variable comparison. |
 
 ![The add step menu, grouped into Run, Variables and Logic.](../assets/img/flows-add-step-menu.png)
@@ -55,6 +55,12 @@ Use a test step when you need one test rather than a whole scenario.
 4. For a browser test, choose **Chrome** or **Edge**.
 5. Choose **Continue flow** or **Stop flow**. **Stop flow** is the default.
 
+To pick a different test later, use **Swap** in **Step settings**.
+
+A test also has its own browser setting. See [Choose the browser for a test](../tests/create-test-script.md#choose-the-browser-for-a-test).
+
+<!-- CONFIRM: how the browser chosen in a flow step relates to the test's own choice. Do not describe the relationship until confirmed. -->
+
 ![Step settings for a test: the chosen test with a Swap link, the browser choice, If it fails, and Delete step.](../assets/img/flows-test-settings.png)
 
 The step is linked to the test, application and environment by ID, so renaming them does not break it. The card shows the application, environment, browser or Windows platform, and whether a failure stops the flow.
@@ -70,7 +76,7 @@ See [Variables in a flow](logic-variables-replacements.md#variables-in-a-flow).
 
 ## Search & replace step
 
-Put **Search & replace** directly above the scenario or test whose inputs you want to change. One step holds up to 50 rules. Under **Applies to**, choose:
+Put **Search & replace** directly above the scenario or test you want to change. It replaces a variable, environment, authentication or Microsoft login user, not arbitrary text. One step holds up to 50 rules. Under **Applies to**, choose:
 
 - **Next step**: only the scenario or test directly below it.
 - **Every step below**: every later scenario and test, on every path.
@@ -84,11 +90,15 @@ A condition must sit directly below one of these:
 - a **Scenario** or **Test**, which gives **Passed** and **Failed** paths
 - a **Get variable** step, which gives **True** and **False** paths after a comparison
 
+It cannot follow **Start**, **Set variable**, **Search & replace** or another condition.
+
 If the step already has steps below it when you add a condition, the menu asks what to do with them:
 
 - **Gate existing steps on Passed/True** moves them onto the left path.
 - **Gate existing steps on Failed/False** moves them onto the right path.
 - **Add as a separate branch** leaves them where they are and adds an empty condition.
+
+See [Conditions](logic-variables-replacements.md#conditions) for the rest.
 
 ## Series and Parallel
 
@@ -135,6 +145,7 @@ Open a card's **…** menu, or right-click the card.
 | **Add comment** | Pins a note to the card. Becomes **View comments** once the step has one. See [Add a comment to a step](collaborate-and-manage.md#add-a-comment-to-a-step). |
 | **Change test…** / **Change scenario…** | Picks a different test or scenario. The ⇄ button on the card and **Swap** in **Step settings** do the same. |
 | **Open test** / **Open scenario** | Opens it in your library in a new tab. |
+| **Change variable** | On a **Set variable** or **Get variable** card, picks a different variable. |
 | **Move to … branch** | Moves the first step of a condition path to the other path. |
 | **Duplicate** | Places a copy beside the original. Comments are not copied. |
 | **Delete** | Removes the card and reconnects the steps below it. You can also use **Delete step** at the bottom of **Step settings**. |
