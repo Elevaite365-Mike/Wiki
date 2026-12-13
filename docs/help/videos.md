@@ -29,6 +29,12 @@ Longer, application-specific walkthroughs.
 | [Business Central](https://www.youtube.com/watch?v=5tX35sYgiqw) | [D365 Business Central commands](../commands/d365-business-central.md) |
 | [F&O best practices](https://www.youtube.com/watch?v=O0Egbqn9izc) | [D365 Finance & Operations commands](../commands/d365-finance-operations.md) |
 
+## Flows
+
+| Video | Article |
+| --- | --- |
+| [Flows demo](https://www.youtube.com/watch?v=j120usqNAR4) | [Understand flows](../flows/index.md) |
+
 ## Feature previews
 
 | Video | Article |
