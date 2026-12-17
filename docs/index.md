@@ -4,7 +4,7 @@ hide:
   - toc
 ---
 
-# Welcome to the elevaite365 Help Centre
+# Welcome to the elevaite365 Help Center
 
 New here? The quickstart takes you from an empty instance to a scheduled test.
 
